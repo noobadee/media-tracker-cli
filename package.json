@@ -1,8 +1,11 @@
 {
-  "name": "media-tracker",
+  "name": "media-tracker-cli",
   "version": "1.0.0",
+  "bin": {
+    "media-tracker-cli": "./dist/app.js"
+  },
   "description": "Media tracker is a CLI app that allows us to track movies, documentary films, and TV series we are watching.",
-  "main": "src/cli.ts",
+  "main": "src/app.ts",
   "scripts": {
     "dev": "tsx src/app.ts",
     "build": "tsc",
